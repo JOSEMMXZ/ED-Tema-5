@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.josephsystems.moishellsort_02.ShellSort02Controller">
+
+    <top>
+        <VBox alignment="CENTER" spacing="10" style="-fx-padding:15; -fx-background-color:#283845;">
+            <Text text="ShellSort Paso a Paso" fill="white" style="-fx-font-size:20;"/>
+            <HBox spacing="10">
+                <TextField fx:id="txtNumeros" promptText="Ej: 9,2,7,4,1" prefWidth="250"/>
+                <Button text="Cargar" onAction="#cargarDatos"/>
+                <Button text="Siguiente Paso" onAction="#siguientePaso"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TextArea fx:id="txtPaso" wrapText="true" style="-fx-font-size:16; -fx-padding:15;"/>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.josephsystems.moeinter_02.HelloController" style="-fx-background-color:#0f172a; -fx-padding:20;">
+    <top>
+        <Label text="Intercalación de 3 Archivos" style="-fx-text-fill:white; -fx-font-size:24;" />
+    </top>
+
+
+    <center>
+        <VBox spacing="12" alignment="CENTER">
+            <TextField fx:id="fileA" promptText="Archivo A" />
+            <TextField fx:id="fileB" promptText="Archivo B" />
+            <TextField fx:id="fileC" promptText="Archivo C" />
+            <Button text="Intercalar" onAction="#onIntercalar" style="-fx-background-color:#22d3ee; -fx-text-fill:black; -fx-padding:8 16;" />
+            <TextArea fx:id="output" prefRowCount="10" />
+        </VBox>
+    </center>
+</BorderPane>

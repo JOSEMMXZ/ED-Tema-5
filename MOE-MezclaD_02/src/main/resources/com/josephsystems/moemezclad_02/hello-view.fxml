@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.josephsystems.moemezclad_02.HelloController"
+      spacing="20" alignment="TOP_CENTER"
+      style="-fx-background-color:#223344; -fx-padding:20;">
+
+    <Text text="MEZCLA DIRECTA – ARCHIVOS (EJERCICIO 2)"
+          style="-fx-fill:white; -fx-font-size:22px;"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <TextField fx:id="txtEntrada"
+                   promptText="Ej: 7,3,9,1,4,2"
+                   style="-fx-pref-width:300; -fx-background-radius:10;"/>
+        <Button text="Procesar" onAction="#procesar"
+                style="-fx-background-color:#4CAF50; -fx-text-fill:white;"/>
+    </HBox>
+
+    <HBox spacing="20" alignment="CENTER">
+        <VBox alignment="CENTER">
+            <Text text="Archivo A" style="-fx-fill:white; -fx-font-size:18px;"/>
+            <TextArea fx:id="txtA" prefWidth="200" prefHeight="150"/>
+        </VBox>
+
+        <VBox alignment="CENTER">
+            <Text text="Archivo B" style="-fx-fill:white; -fx-font-size:18px;"/>
+            <TextArea fx:id="txtB" prefWidth="200" prefHeight="150"/>
+        </VBox>
+
+        <VBox alignment="CENTER">
+            <Text text="Resultado Final" style="-fx-fill:white; -fx-font-size:18px;"/>
+            <TextArea fx:id="txtFinal" prefWidth="200" prefHeight="150"/>
+        </VBox>
+    </HBox>
+
+</VBox>

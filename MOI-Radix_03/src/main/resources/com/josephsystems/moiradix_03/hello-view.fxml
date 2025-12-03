@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.josephsystems.moiradix_03.ControllerRadix3"
+            style="-fx-background-color:#1a535c;">
+
+    <top>
+        <VBox spacing="10" alignment="CENTER" style="-fx-padding:20;">
+            <Text text="RADIX SORT – COLAS"
+                  style="-fx-fill:white; -fx-font-size:28; -fx-font-weight:bold;"/>
+
+            <HBox spacing="10">
+                <TextField fx:id="txtNumeros" promptText="Ej: 23,5,102,44,8"
+                           style="-fx-background-radius:10; -fx-pref-width:260;"/>
+                <Button text="Simular"
+                        onAction="#btnSimular"
+                        style="-fx-background-color:#ff6b6b; -fx-text-fill:white; -fx-background-radius:10;"/>
+            </HBox>
+
+            <Text fx:id="txtInfo" text="Esperando datos..."
+                  style="-fx-fill:#ffe66d; -fx-font-size:18; -fx-font-weight:bold;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="20" alignment="CENTER" style="-fx-padding:20;">
+            <HBox fx:id="filaPrincipal" spacing="10" alignment="CENTER"/>
+            <GridPane fx:id="gridColas" hgap="15" vgap="15"/>
+        </VBox>
+    </center>
+
+</BorderPane>

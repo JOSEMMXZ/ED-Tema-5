@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.josephsystems.moburbuja01.Controller.SortController"
+            prefWidth="700" prefHeight="450"
+            style="-fx-background-color: linear-gradient(to bottom right, #a8edea, #fed6e3);">
+
+    <top>
+        <VBox alignment="CENTER" spacing="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Text text="Visualizador del Método de Ordenamiento Burbuja"
+                  style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-fill: #333;" />
+
+            <HBox alignment="CENTER" spacing="15">
+                <Button fx:id="btnGenerate" text="Generar Nuevos Números"
+                        style="-fx-background-color: #6DD5FA; -fx-font-weight: bold; -fx-text-fill: #333;" />
+                <Button fx:id="btnSort" text="Ordenar (Burbuja)"
+                        style="-fx-background-color: #FFB6C1; -fx-font-weight: bold; -fx-text-fill: #333;" />
+
+                <Label text="Velocidad:" style="-fx-font-size: 14px; -fx-text-fill: #333;" />
+                <ChoiceBox fx:id="speedChoice" prefWidth="100" />
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <AnchorPane fx:id="paneBars" prefWidth="700" prefHeight="300"
+                    style="-fx-background-color: white; -fx-border-color: #ccc; -fx-border-width: 2;">
+        </AnchorPane>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER" spacing="20">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Label fx:id="lblComparisons" text="Comparaciones: 0"
+                   style="-fx-font-weight: bold; -fx-text-fill: #333;" />
+            <Label fx:id="lblSwaps" text="Intercambios: 0"
+                   style="-fx-font-weight: bold; -fx-text-fill: #333;" />
+        </HBox>
+    </bottom>
+</BorderPane>

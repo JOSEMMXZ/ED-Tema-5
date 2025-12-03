@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.josephsystems.moeinter_03.HelloController"
+            style="-fx-background-color:#1e1b4b; -fx-padding:18;">
+
+    <top>
+        <VBox alignment="CENTER" spacing="8">
+            <Label text="Intercalación Visual con Barras"
+                   style="-fx-text-fill:white; -fx-font-size:22; -fx-font-weight:bold;"/>
+            <Label text="Ingresa listas ordenadas separadas por comas. Ejemplo: 2,4,6"
+                   style="-fx-text-fill:#cbd5e1;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="12" alignment="TOP_CENTER" style="-fx-padding:12;">
+
+            <!-- Entradas -->
+            <HBox spacing="10" alignment="CENTER">
+                <TextField fx:id="listA" promptText="Lista A (ej: 1,3,5)" HBox.hgrow="ALWAYS"/>
+                <TextField fx:id="listB" promptText="Lista B (ej: 2,4,6)" HBox.hgrow="ALWAYS"/>
+            </HBox>
+
+            <!-- Botones -->
+            <HBox spacing="12" alignment="CENTER">
+                <Button text="Mostrar Listas" onAction="#onMostrar"
+                        style="-fx-background-color:#a78bfa; -fx-text-fill:white; -fx-padding:8 16; -fx-background-radius:8;"/>
+
+                <Button text="Intercalar" onAction="#onIntercalar"
+                        style="-fx-background-color:#f472b6; -fx-text-fill:white; -fx-padding:8 16; -fx-background-radius:8;"/>
+            </HBox>
+
+            <!-- Visualización de barras -->
+            <VBox spacing="8" alignment="CENTER" prefWidth="600">
+
+                <!-- Lista A -->
+                <Label text="Lista A:" style="-fx-text-fill:#e6edf3; -fx-font-weight:bold;"/>
+                <ScrollPane fitToHeight="true" fitToWidth="true" prefViewportHeight="120" prefViewportWidth="560">
+                    <HBox fx:id="boxA" spacing="8" alignment="BOTTOM_LEFT" style="-fx-padding:8;"/>
+                </ScrollPane>
+
+                <!-- Lista B -->
+                <Label text="Lista B:" style="-fx-text-fill:#e6edf3; -fx-font-weight:bold;"/>
+                <ScrollPane fitToHeight="true" fitToWidth="true" prefViewportHeight="120" prefViewportWidth="560">
+                    <HBox fx:id="boxB" spacing="8" alignment="BOTTOM_LEFT" style="-fx-padding:8;"/>
+                </ScrollPane>
+
+                <!-- Resultado -->
+                <Label text="Resultado (Intercalado):"
+                       style="-fx-text-fill:#e6edf3; -fx-font-weight:bold;"/>
+                <ScrollPane fitToHeight="true" fitToWidth="true" prefViewportHeight="140" prefViewportWidth="560">
+                    <HBox fx:id="boxFinal" spacing="10" alignment="BOTTOM_LEFT" style="-fx-padding:8;"/>
+                </ScrollPane>
+
+            </VBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>

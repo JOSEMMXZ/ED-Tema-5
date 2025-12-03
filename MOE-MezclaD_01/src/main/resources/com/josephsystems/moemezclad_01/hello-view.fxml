@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.josephsystems.moemezclad_01.HelloController"
+            style="-fx-background-color: #1E2A38; -fx-padding: 20;">
+
+    <top>
+        <VBox alignment="CENTER" spacing="10">
+            <Text text="MEZCLA DIRECTA – EJERCICIO 1"
+                  style="-fx-fill: white; -fx-font-size: 22px; -fx-font-weight: bold;"/>
+            <HBox alignment="CENTER" spacing="10">
+                <TextField fx:id="txtNumeros"
+                           promptText="Ej: 5,1,9,3,2"
+                           style="-fx-background-radius: 10; -fx-pref-width: 300;"/>
+                <Button text="ORDENAR" onAction="#ordenar"
+                        style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-padding:10 20;"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToHeight="true" fitToWidth="true"
+                    style="-fx-background: transparent; -fx-padding: 20;">
+            <HBox fx:id="panelBarras" spacing="5" alignment="BOTTOM_CENTER"/>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

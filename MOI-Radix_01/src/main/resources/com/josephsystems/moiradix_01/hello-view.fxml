@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.josephsystems.moiradix_01.ControllerRadix1"
+            style="-fx-background-color:#1d3557;">
+
+    <top>
+        <VBox alignment="CENTER" spacing="10" style="-fx-padding:20;">
+            <Text text="RADIX SORT – EJERCICIO 1"
+                  style="-fx-fill:white; -fx-font-size:26; -fx-font-weight:bold;"/>
+            <HBox spacing="10" alignment="CENTER">
+                <TextField fx:id="txtNumeros" promptText="Ej: 50,20,90,10"
+                           style="-fx-pref-width:260; -fx-background-radius:10;"/>
+                <Button text="Ordenar" onAction="#btnOrdenar"
+                        style="-fx-background-color:#e63946; -fx-text-fill:white; -fx-background-radius:10;"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" fitToHeight="true" style="-fx-padding:15;">
+            <HBox fx:id="contenedorBarras" spacing="15" alignment="BOTTOM_CENTER"/>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

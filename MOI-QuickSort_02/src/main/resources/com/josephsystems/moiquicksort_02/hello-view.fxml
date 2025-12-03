@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.josephsystems.moiquicksort_02.Controller.QuickSort02Controller"
+            style="-fx-background-color: linear-gradient(to bottom, #ff9a9e, #fad0c4);">
+
+    <VBox spacing="20" alignment="CENTER" prefWidth="700" layoutX="50" layoutY="40">
+
+        <Label text="QuickSort - Paso a Paso"
+               style="-fx-font-size: 26px; -fx-text-fill: white; -fx-font-weight: bold;" />
+
+        <TextField fx:id="txtNumeros"
+                   promptText="Ejemplo: 9, 4, 2, 7"
+                   style="-fx-background-radius: 10; -fx-font-size: 16px; -fx-padding: 8;"
+                   maxWidth="300"/>
+
+        <Button text="Generar Pasos"
+                onAction="#generarPasos"
+                style="-fx-background-color: #f06292; -fx-text-fill: white;
+                       -fx-font-size: 18px; -fx-background-radius: 10;
+                       -fx-padding: 10 20;" />
+
+        <Button text="Siguiente Paso"
+                onAction="#siguientePaso"
+                style="-fx-background-color: #e91e63; -fx-text-fill: white;
+                       -fx-font-size: 18px; -fx-background-radius: 10;
+                       -fx-padding: 10 20;" />
+
+        <Label fx:id="lblEstado"
+               style="-fx-font-size: 20px; -fx-text-fill: white; -fx-font-weight: bold;"
+               wrapText="true"
+               maxWidth="650"/>
+
+    </VBox>
+
+</AnchorPane>

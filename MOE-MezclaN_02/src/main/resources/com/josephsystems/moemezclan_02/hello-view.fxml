@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.josephsystems.moemezclan_02.HelloController"
+            style="-fx-padding:20; -fx-background-color:#21243D;">
+
+    <top>
+        <VBox alignment="CENTER" spacing="10">
+            <Label text="Mezcla Natural - Ejercicio 2 (Archivos)"
+                   style="-fx-text-fill:white; -fx-font-size:22;"/>
+
+            <Button text="Cargar Archivo"
+                    onAction="#cargarArchivo"
+                    style="-fx-background-color:#4AA3DF; -fx-text-fill:white; -fx-padding:10; -fx-font-size:16;"/>
+
+            <Label fx:id="lblArchivo" text="Ningún archivo seleccionado"
+                   style="-fx-text-fill:#E0E0E0; -fx-font-size:14;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <GridPane hgap="15" vgap="10" style="-fx-padding:20;">
+            <columnConstraints>
+                <ColumnConstraints percentWidth="33"/>
+                <ColumnConstraints percentWidth="33"/>
+                <ColumnConstraints percentWidth="33"/>
+            </columnConstraints>
+
+            <rowConstraints>
+                <RowConstraints percentHeight="50"/>
+                <RowConstraints percentHeight="50"/>
+            </rowConstraints>
+
+            <Label text="Datos Originales" style="-fx-text-fill:white; -fx-font-size:16;"
+                   GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <TextArea fx:id="txtOriginal" wrapText="true"
+                      style="-fx-background-color:#30334E; -fx-text-fill:white;"
+                      GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+
+            <Label text="Runs Detectados" style="-fx-text-fill:white; -fx-font-size:16;"
+                   GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+            <TextArea fx:id="txtRuns" wrapText="true"
+                      style="-fx-background-color:#30334E; -fx-text-fill:white;"
+                      GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+            <Label text="Resultado" style="-fx-text-fill:white; -fx-font-size:16;"
+                   GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+            <TextArea fx:id="txtResultado" wrapText="true"
+                      style="-fx-background-color:#30334E; -fx-text-fill:white;"
+                      GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+        </GridPane>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER" style="-fx-padding:15;">
+            <Button text="Ordenar"
+                    onAction="#ordenar"
+                    style="-fx-background-color:#40C463; -fx-text-fill:white; -fx-padding:10; -fx-font-size:18;"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.josephsystems.moeintercalacion_03.HelloController" style="-fx-background-color:#1e1b4b; -fx-padding:20;">
+    <top>
+        <Label text="Intercalación Visual con Barras" style="-fx-text-fill:white; -fx-font-size:24;"</Label>
+    </top>

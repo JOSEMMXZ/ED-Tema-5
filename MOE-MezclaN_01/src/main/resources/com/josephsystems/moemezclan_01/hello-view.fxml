@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.josephsystems.moemezclan_01.HelloController"
+            style="-fx-padding:20; -fx-background-color:#1E1E2F;">
+
+    <top>
+        <VBox spacing="10" alignment="CENTER">
+            <Label text="Mezcla Natural - Ejercicio 1" style="-fx-text-fill:white; -fx-font-size:22;"/>
+            <TextField fx:id="txtNumeros" promptText="Ej: 5,1,8,3,9" style="-fx-background-radius:8; -fx-padding:5;"/>
+            <Button text="Generar y Ordenar" onAction="#generar"
+                    style="-fx-background-color:#4AA3DF; -fx-text-fill:white; -fx-padding:10; -fx-font-size:16;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToHeight="true" fitToWidth="true" style="-fx-padding:15;">
+            <HBox fx:id="contenedorBarras" spacing="8" alignment="BOTTOM_CENTER"/>
+        </ScrollPane>
+    </center>
+
+</BorderPane>
